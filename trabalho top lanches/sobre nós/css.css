@@ -1,0 +1,82 @@
+/* SOBRE */
+
+.sobre{
+    padding:120px 20px;
+    background:linear-gradient(180deg,#111,#1a1a1a);
+    color:white;
+}
+
+/* TÍTULO */
+
+.sobre h2{
+    text-align:center;
+    font-size:4rem;
+    margin-bottom:60px;
+    letter-spacing:2px;
+}
+
+.sobre h2::after{
+    content:"";
+    width:80px;
+    height:4px;
+    background:#ff7b00;
+    display:block;
+    margin:10px auto;
+}
+
+/* CONTAINER */
+
+.sobre-container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+/* TEXTO */
+
+.sobre-texto{
+    max-width:500px;
+}
+
+.sobre-texto h3{
+    font-size:2.8rem;
+    margin-bottom:20px;
+    color:#ff7b00;
+}
+
+.sobre-texto p{
+    font-size:1.6rem;
+    line-height:2.6rem;
+    margin-bottom:15px;
+    color:#ccc;
+}
+
+/* IMAGEM */
+
+.sobre-img{
+    position:relative;
+}
+
+.sobre-img img{
+    width:380px;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.7);
+    transition:0.4s;
+}
+
+.sobre-img img:hover{
+    transform:scale(1.05);
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+    .sobre-container{
+        flex-direction:column;
+        text-align:center;
+    }
+}

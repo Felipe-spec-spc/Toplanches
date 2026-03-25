@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funcionario</title>
+    <link rel="stylesheet" href="css.css">
+    
+</head>
+<body class="body">
+  <section class="funcionarios">
+
+<h2>Área do Funcionário</h2>
+
+<div class="login-box" id="loginBox">
+
+    <input type="text" id="login" placeholder="Login">
+    <input type="password" id="senha" placeholder="Senha">
+
+    <button onclick="entrar()">Entrar</button>
+
+    <p id="mensagem"></p>
+
+</div>
+
+<!-- ÁREA DE TREINAMENTO (fica escondida) -->
+<div class="treinamento" id="treinamento" style="display: none;">
+
+    <h2>Treinamento de Funcionários</h2>
+
+    <p>Bem-vindo ao sistema interno da Top Lanches!</p>
+
+    <ul>
+        <li>✔ Higiene sempre em primeiro lugar</li>
+        <li>✔ Atendimento rápido e educado</li>
+        <li>✔ Conferir pedidos antes de entregar</li>
+        <li>✔ Manter o ambiente organizado</li>
+    </ul>
+
+</div>
+
+
+</section>
+
+<script>
+function entrar(){
+    const login = document.getElementById("login").value;
+    const senha = document.getElementById("senha").value;
+    const mensagem = document.getElementById("mensagem");
+
+    if(login === "login1" && senha === "123"){
+        document.getElementById("loginBox").style.display = "none";
+        document.getElementById("treinamento").style.display = "block";
+    } else {
+        mensagem.textContent = "Login ou senha incorretos!";
+        mensagem.style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>

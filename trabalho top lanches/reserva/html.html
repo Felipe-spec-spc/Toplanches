@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body style="background-color: black;">
+
+<h2 style="color: white; text-align: center;">Faça sua Reserva</h2>
+
+<div class="reserva-container">
+
+    <input type="text" id="nome" placeholder="Seu nome">
+    <input type="number" id="pessoas" placeholder="Quantidade de pessoas">
+    <input type="date" id="data">
+    <input type="time" id="hora">
+
+    <button onclick="fazerReserva()">Reservar</button>
+
+    <p id="msg-reserva"></p>
+
+</div>
+
+<script>
+function fazerReserva(){
+    const nome = document.getElementById("nome").value;
+    const pessoas = document.getElementById("pessoas").value;
+    const data = document.getElementById("data").value;
+    const hora = document.getElementById("hora").value;
+    const msg = document.getElementById("msg-reserva");
+
+    if(nome && pessoas && data && hora){
+
+        msg.textContent = "✅ Reserva concluída com sucesso!";
+        msg.style.color = "#00ff88";
+
+        // animação
+        msg.style.opacity = "0";
+        setTimeout(() => {
+            msg.style.opacity = "1";
+        }, 100);
+
+        // limpa os campos
+        document.getElementById("nome").value = "";
+        document.getElementById("pessoas").value = "";
+        document.getElementById("data").value = "";
+        document.getElementById("hora").value = "";
+
+    } else {
+        msg.textContent = "❌ Preencha todos os campos!";
+        msg.style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>
